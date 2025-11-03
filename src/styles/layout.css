@@ -12,6 +12,23 @@ body.theme--light {
   line-height: 1.6;
 }
 
+.skip-link {
+  position: absolute;
+  top: -200px;
+  left: 1rem;
+  background: var(--color-dark);
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: top 0.2s ease;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
 a {
   color: inherit;
 }

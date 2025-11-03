@@ -19,6 +19,9 @@ const Layout = ({ children }) => {
 
   return (
     <>
+      <a className="skip-link" href="#inicio">
+        Saltar al contenido principal
+      </a>
       <header className="site-header" role="banner">
         <div className="container site-header__inner">
           <a href="#inicio" className="logo-link" aria-label="Volver al inicio">
