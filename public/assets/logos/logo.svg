@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 32" role="img" aria-labelledby="title desc">
+  <title id="title">Nombre de la Empresa</title>
+  <desc id="desc">Logotipo genérico en tonos azules.</desc>
+  <rect width="120" height="32" rx="6" fill="#0070f3" />
+  <text x="60" y="21" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#ffffff">
+    Tu Empresa
+  </text>
+</svg>

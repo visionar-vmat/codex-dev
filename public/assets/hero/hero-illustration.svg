@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Ilustración de servicios digitales</title>
+  <desc id="heroDesc">Elementos abstractos que simbolizan analítica y marketing digital.</desc>
+  <rect width="600" height="400" rx="32" fill="#f0f4ff" />
+  <circle cx="160" cy="160" r="80" fill="#0070f3" opacity="0.8" />
+  <circle cx="420" cy="220" r="100" fill="#00b894" opacity="0.7" />
+  <rect x="180" y="250" width="240" height="80" rx="16" fill="#1e2733" opacity="0.9" />
+</svg>
